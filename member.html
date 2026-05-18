@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #1c1c1c;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            border-bottom: 2px solid orange;
+        }
+
+        nav h2 {
+            color: orange;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            padding: 30px;
+        }
+
+        .welcome h1 {
+            color: orange;
+            margin-bottom: 10px;
+        }
+
+        /* Cards */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 0 30px 30px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 250px;
+            border: 1px solid #333;
+        }
+
+        .card h3 {
+            color: orange;
+            margin-bottom: 10px;
+        }
+
+        /* Payment Table */
+        .payment-section {
+            padding: 30px;
+        }
+
+        .payment-section h2 {
+            margin-bottom: 15px;
+            color: orange;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #1c1c1c;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: orange;
+            color: black;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Gym Member Panel</h2>
+
+        <ul>
+            <li>Home</li>
+            <li>Workout</li>
+            <li>Payments</li>
+            <li>Profile</li>
+        </ul>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h1>Welcome, Member!</h1>
+        <p>Check your membership, workout plan, attendance, and payment details.</p>
+    </section>
+
+    <!-- Dashboard Cards -->
+    <section class="card-container">
+
+        <div class="card">
+            <h3>Membership Status</h3>
+            <p>Premium Plan - Active</p>
+        </div>
+
+        <div class="card">
+            <h3>Attendance Percentage</h3>
+            <p>85%</p>
+        </div>
+
+        <div class="card">
+            <h3>Workout Plan</h3>
+            <p>Monday: Chest Workout</p>
+            <p>Tuesday: Cardio</p>
+            <p>Wednesday: Strength Training</p>
+        </div>
+
+    </section>
+
+    <!-- Payment History Table -->
+    <section class="payment-section">
+        <h2>Payment History</h2>
+
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>01 May 2026</td>
+                <td>₹1500</td>
+                <td>Paid</td>
+            </tr>
+
+            <tr>
+                <td>01 April 2026</td>
+                <td>₹1500</td>
+                <td>Paid</td>
+            </tr>
+
+            <tr>
+                <td>01 March 2026</td>
+                <td>₹1500</td>
+                <td>Paid</td>
+            </tr>
+        </table>
+    </section>
+
+</body>
+</html>
